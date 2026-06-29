@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Calzados Vergara: tienda de calzados en Avda. Monday, Presidente Franco. Consultas por WhatsApp."
+    />
+    <title>Calzados Vergara | Estilo urbano en Presidente Franco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Calzados Vergara inicio">
+        <img
+          src="assets/logoCalzadosVergara.png"
+          alt="Logo Calzados Vergara"
+          class="brand-logo"
+        />
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-controls="main-menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="main-menu">
+        <a class="nav-link active" href="#inicio">Inicio</a>
+        <a class="nav-link" href="#tendencias">Tendencias</a>
+        <a class="nav-link" href="#tiendas">Nuestras Tiendas</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+        <a
+          class="nav-link nav-whatsapp"
+          href="#"
+          data-whatsapp
+          data-message="Hola, quiero consultar por los calzados disponibles en Calzados Vergara."
+        >
+          <span class="whatsapp-mark" aria-hidden="true">W</span>
+          Consultar WhatsApp
+        </a>
+      </div>
+    </nav>
+
+    <header class="site-header" id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">
+            EL ESTILO URBANO<br />
+            QUE TE DEFINE
+          </h1>
+          <p class="hero-copy">
+            Encontr&aacute; los calzados m&aacute;s buscados para tu ritmo de
+            vida. Visit&aacute;nos en la Avda. Monday, Presidente Franco.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="#"
+            data-whatsapp
+            data-message="Hola, quiero consultar por las novedades disponibles en Calzados Vergara."
+          >
+            CONSULTAR NOVEDADES POR WHATSAPP
+          </a>
+        </div>
+
+        <div class="hero-product" aria-hidden="true">
+          <img
+            src="assets/NikeAirRed.png"
+            alt=""
+            class="hero-shoe"
+          />
+          <span class="shoe-shadow"></span>
+        </div>
+
+        <a class="scroll-cue" href="#tendencias" aria-label="Ir a tendencias">
+          <span></span>
+          <span></span>
+        </a>
+      </section>
+    </header>
+
+    <main>
+      <section class="section trends-section" id="tendencias">
+        <div class="section-heading">
+          <h2>NUESTRAS &Uacute;LTIMAS TENDENCIAS</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Adidas.png"
+                alt="Calzado Pegasus Trail"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Pegasus Trail</h3>
+              <p>Consultar disponibilidad</p>
+              <a
+                class="btn btn-card"
+                href="#"
+                data-whatsapp
+                data-message="Hola, quiero consultar disponibilidad del modelo Pegasus Trail en Calzados Vergara."
+              >
+                CONSULTAR POR WHATSAPP
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Vans.png"
+                alt="Calzado Stan Smith Classic"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Stan Smith Classic</h3>
+              <p>Consultar disponibilidad</p>
+              <a
+                class="btn btn-card"
+                href="#"
+                data-whatsapp
+                data-message="Hola, quiero consultar disponibilidad del modelo Stan Smith Classic en Calzados Vergara."
+              >
+                CONSULTAR POR WHATSAPP
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Puma.png"
+                alt="Calzado 550 Series"
+              />
+            </div>
+            <div class="product-info">
+              <h3>550 Series</h3>
+              <p>Consultar disponibilidad</p>
+              <a
+                class="btn btn-card"
+                href="#"
+                data-whatsapp
+                data-message="Hola, quiero consultar disponibilidad del modelo 550 Series en Calzados Vergara."
+              >
+                CONSULTAR POR WHATSAPP
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stores-section" id="tiendas">
+        <div class="stores-layout">
+          <div class="stores-heading">
+            <h2>ENCU&Eacute;NTRANOS EN AVDA. MONDAY</h2>
+            <p class="section-copy">
+              Tenemos dos locales sobre la Avda. Monday en Presidente Franco
+              para que puedas visitarnos y encontrar tus calzados favoritos.
+            </p>
+          </div>
+
+          <div class="store-cards">
+            <article class="store-card">
+              <span class="location-pin" aria-hidden="true"></span>
+              <h3>Sucursal 1</h3>
+              <p class="store-address">Avda. Monday 212</p>
+              <p class="store-city">Presidente Franco, Paraguay</p>
+              <a
+                class="btn btn-map"
+                href="https://maps.app.goo.gl/KUhVaM5LtmDjahCU6"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-map-branch="1"
+              >
+                C&Oacute;MO LLEGAR
+              </a>
+            </article>
+
+            <article class="store-card">
+              <span class="location-pin" aria-hidden="true"></span>
+              <h3>Sucursal 2</h3>
+              <p class="store-address">Avda. Monday, Presidente Franco</p>
+              <p class="store-city">Presidente Franco, Paraguay</p>
+              <a
+                class="btn btn-map"
+                href="https://maps.app.goo.gl/M6bZAPGoF9ozAcV96"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-map-branch="2"
+              >
+                C&Oacute;MO LLEGAR
+              </a>
+            </article>
+          </div>
+
+          <div class="map-placeholder" role="group" aria-label="Mapa ilustrado de ubicacion">
+            <span class="map-road map-road-main" aria-hidden="true"></span>
+            <span class="map-road map-road-secondary" aria-hidden="true"></span>
+            <span class="map-road map-road-third" aria-hidden="true"></span>
+            <div class="map-content">
+              <span class="location-pin map-pin" aria-hidden="true"></span>
+              <p>Calzados Vergara</p>
+              <strong>Avda. Monday, Presidente Franco</strong>
+              <div class="map-actions" aria-label="Abrir ubicaciones en Google Maps">
+                <a
+                  class="btn btn-map-small"
+                  href="https://maps.app.goo.gl/KUhVaM5LtmDjahCU6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-map-branch="1"
+                >
+                  Ver Sucursal 1
+                </a>
+                <a
+                  class="btn btn-map-small"
+                  href="https://maps.app.goo.gl/M6bZAPGoF9ozAcV96"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-map-branch="2"
+                >
+                  Ver Sucursal 2
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow">CONTACTANOS</p>
+            <h2>HABLEMOS</h2>
+            <h3>&iquest;Busc&aacute;s un modelo, talle o color?</h3>
+            <p>
+              Escribinos y te ayudamos a encontrar el calzado ideal.
+              Tambi&eacute;n pod&eacute;s visitarnos en nuestros locales sobre la
+              Avda. Monday en Presidente Franco.
+            </p>
+            <a
+              class="btn btn-primary"
+              href="#"
+              data-whatsapp
+              data-message="Hola, quiero consultar modelos, talles y disponibilidad en Calzados Vergara."
+            >
+              CONSULTAR POR WHATSAPP
+            </a>
+
+            <ul class="contact-list" aria-label="Datos de contacto">
+              <li>
+                <span class="contact-icon contact-icon-whatsapp" aria-hidden="true">W</span>
+                WhatsApp
+              </li>
+              <li>
+                <span class="contact-icon contact-icon-pin" aria-hidden="true"></span>
+                Avda. Monday
+              </li>
+              <li>
+                <span class="contact-icon contact-icon-place" aria-hidden="true"></span>
+                Presidente Franco, Paraguay
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <h3>Envianos tu consulta</h3>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+
+            <label for="phone">WhatsApp</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" />
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="btn btn-primary" type="submit">ENVIAR CONSULTA</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <a
+      class="floating-whatsapp"
+      href="#"
+      aria-label="Consultar por WhatsApp"
+      data-whatsapp
+      data-message="Hola, quiero consultar por los calzados disponibles en Calzados Vergara."
+    >
+      <span aria-hidden="true">WA</span>
+    </a>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img
+            src="assets/logoCalzadosVergara.png"
+            alt="Logo Calzados Vergara"
+          />
+          <p>&copy; 2026 Calzados Vergara. Todos los derechos reservados.</p>
+          <p>Presidente Franco, Paraguay.</p>
+          <p>Dos locales sobre Avda. Monday.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Enlaces rapidos">
+          <a href="#inicio">Inicio</a>
+          <a href="#tendencias">Tendencias</a>
+          <a href="#tiendas">Nuestras Tiendas</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="footer-action">
+          <a
+            class="btn btn-footer-whatsapp"
+            href="#"
+            data-whatsapp
+            data-message="Hola, quiero consultar por los calzados disponibles en Calzados Vergara."
+          >
+            Consultar WhatsApp
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
